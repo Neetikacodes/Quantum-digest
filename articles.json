@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1796153795553",
+    "title": "Circuit cutting, teleportation, and entanglement distillation for modular quantum computing",
+    "summary": "Because current quantum computers are too small and noisy to run large programs as a single unit, this research explores ways to split them into smaller, connected modules. It shows that the true cost of connecting these modules depends on a careful balance between communication errors and setup effort, rather than just raw computer power.",
+    "tag": "modular computing",
+    "link": "https://pure.qub.ac.uk/en/studentTheses/3948976a-ba19-4ab1-8ca6-ff7213b13261",
+    "date": "2026-12-01T19:36:35.553Z"
+  },
+  {
     "id": "e1796039759828",
     "title": "Hybrid Supervised-unsupervised Learning Framework for Financial Data Analysis Enhanced by Quantum-inspired Computing",
     "summary": "Researchers developed a new computer modeling approach that blends traditional prediction techniques with concepts borrowed from quantum computing to analyze stock market data. While tests on simulated data showed slightly better precision for conservative trading decisions, the overall system performed similarly to random chance.",
