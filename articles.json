@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1796553439727",
+    "title": "Quantum Computing in Banking from Theoretical Foundations to Production-Ready Applications",
+    "summary": "{\"summary\": \"This paper explores how quantum computing",
+    "tag": "quantum",
+    "link": "https://doi.org/10.5281/zenodo.24850306",
+    "date": "2026-12-06T10:37:19.727Z"
+  },
+  {
     "id": "e1796468204881",
     "title": "The Narrowing Window: Quantum Computing and the Law of Late Development",
     "summary": "Unlike past technologies where developing nations could catch up later by buying mature products, quantum computing is being strictly locked down by early export controls and international alliances before a commercial market even exists. To avoid being left behind permanently, developing countries must urgently build a baseline capability not just to use the technology, but to independently negotiate their access to it.",
