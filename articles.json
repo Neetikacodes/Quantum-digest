@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1796644102501",
+    "title": "The Convergence of Quantum Computing and Artificial Intelligence: Transforming the IT Industry, Economy, and Society",
+    "summary": "Combining quantum computing with artificial intelligence could eventually overcome the physical and energy limits slowing down traditional tech, though practical benefits are still unproven. This paper reviews the current state of that intersection, exploring how it might impact industries, cybersecurity, and society while highlighting major technical and ethical hurdles.",
+    "tag": "quantum ai",
+    "link": "https://doi.org/10.5281/zenodo.24909711",
+    "date": "2026-12-07T11:48:22.501Z"
+  },
+  {
     "id": "e1796553439727",
     "title": "Quantum Computing in Banking from Theoretical Foundations to Production-Ready Applications",
     "summary": "{\"summary\": \"This paper explores how quantum computing",
