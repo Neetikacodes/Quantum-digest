@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1796736512389",
+    "title": "The market before the machine: Entrepreneurship in quantum computing",
+    "summary": "Quantum computing is a rare industry where investors and governments are funding companies and buying into the vision long before a reliable, working product actually exists. This unusual backward growth challenges traditional business theories because startups are scaling without the benefit of normal customer feedback.",
+    "tag": "quantum entrepreneurship",
+    "link": "https://doi.org/10.1177/30497531261508125",
+    "date": "2026-12-08T13:28:32.389Z"
+  },
+  {
     "id": "e1796644102501",
     "title": "The Convergence of Quantum Computing and Artificial Intelligence: Transforming the IT Industry, Economy, and Society",
     "summary": "Combining quantum computing with artificial intelligence could eventually overcome the physical and energy limits slowing down traditional tech, though practical benefits are still unproven. This paper reviews the current state of that intersection, exploring how it might impact industries, cybersecurity, and society while highlighting major technical and ethical hurdles.",
