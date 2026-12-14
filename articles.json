@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1797270259933",
+    "title": "Cross-Platform Quantum Cloud Computing Benchmark Dataset for Cost Modeling and Machine Learning-Based QPU Execution Time Prediction",
+    "summary": "Researchers created a large collection of real-world test results from major quantum computing cloud services to help compare their performance. This data can be used to train machine learning models that predict how long and how expensive it will be to run future quantum programs.",
+    "tag": "cost modeling",
+    "link": "https://doi.org/10.5281/zenodo.25152726",
+    "date": "2026-12-14T17:44:19.933Z"
+  },
+  {
     "id": "e1797178556445",
     "title": "Reproducibility code for When a quantum processor needs nearby classical computing",
     "summary": "This software package contains the code and data needed to reproduce a study on how quantum computers and traditional computers must work closely together to function properly. It provides tools for analyzing chemistry problems, decoding data, and generating the figures found in the original research.",
