@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1797371617298",
+    "title": "Secure Multi-Party Computation Based on Blind Quantum Computing",
+    "summary": "This paper introduces a new method for multiple parties to jointly run computations on a cloud-based quantum computer without having to trust the platform or each other. By redesigning how the quantum data is structured and verified, the approach prevents any single user from having too much control and stops users from cheating.",
+    "tag": "secure computation",
+    "link": "https://doi.org/10.3390/e28121390",
+    "date": "2026-12-15T21:53:37.298Z"
+  },
+  {
     "id": "e1797270259933",
     "title": "Cross-Platform Quantum Cloud Computing Benchmark Dataset for Cost Modeling and Machine Learning-Based QPU Execution Time Prediction",
     "summary": "Researchers created a large collection of real-world test results from major quantum computing cloud services to help compare their performance. This data can be used to train machine learning models that predict how long and how expensive it will be to run future quantum programs.",
