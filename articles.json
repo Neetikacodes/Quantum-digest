@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1797428194042",
+    "title": "Quantum computing for peak-power control in coherent optical OFDM: an oracle-aware study of threshold search and iteration randomization",
+    "summary": "{\"summary\": \"Researchers tested a quantum-inspired",
+    "tag": "quantum",
+    "link": "https://doi.org/10.1515/joc-2026-0510",
+    "date": "2026-12-16T13:36:34.042Z"
+  },
+  {
     "id": "e1797371617298",
     "title": "Secure Multi-Party Computation Based on Blind Quantum Computing",
     "summary": "This paper introduces a new method for multiple parties to jointly run computations on a cloud-based quantum computer without having to trust the platform or each other. By redesigning how the quantum data is structured and verified, the approach prevents any single user from having too much control and stops users from cheating.",
