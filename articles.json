@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1797496736683",
+    "title": "Quantum Computing Methods for Agricultural Applications and Sensor Data Analysis: A Review of Specific Applications",
+    "summary": "{\"summary\": \"Researchers reviewed studies",
+    "tag": "quantum",
+    "link": "https://doi.org/10.3390/s26247935",
+    "date": "2026-12-17T08:38:56.683Z"
+  },
+  {
     "id": "e1797428194042",
     "title": "Quantum computing for peak-power control in coherent optical OFDM: an oracle-aware study of threshold search and iteration randomization",
     "summary": "{\"summary\": \"Researchers tested a quantum-inspired",
