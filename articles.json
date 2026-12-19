@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1797667927201",
+    "title": "Quantum computing for transport research: an introduction, systematic review, and perspective",
+    "summary": "{\"summary\": \"As modern transportation systems generate massive amounts of data, researchers are exploring quantum computers to solve complex routing and traffic optimization challenges. This paper reviews current studies in the field and outlines a practical roadmap to help scientists build quantum",
+    "tag": "quantum",
+    "link": "https://doi.org/10.1016/j.trc.2026.106213",
+    "date": "2026-12-19T08:12:07.201Z"
+  },
+  {
     "id": "e1797582672451",
     "title": "Architectural Affinity between Quantum Computing Substrates and Dynamic Intelligence: An Architectural Hypothesis on Computation and Intelligence that Preserve Open Possibilities",
     "summary": "This paper explores whether quantum computers, which naturally keep multiple possibilities open at once, are uniquely suited to run advanced artificial intelligence systems that thrive on ambiguity and context. Rather than claiming performance benefits, it asks a fundamental question about how matching AI to the right type of computing hardware could change our approach to technology.",
