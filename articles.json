@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1797755306567",
+    "title": "双通道量子阱湮灭场:负通道信息量计算程序——以氢原子条数为计数基础 10-95-65Dual-Channel Quantum-Well Annihilation Field: A Program for Computing Negative-Channel Information Content, Counting by Hydrogen-Atom Tracks",
+    "summary": "This theoretical paper proposes a conceptual framework for calculating information content in a simulated feedback system by counting hydrogen-atom tracks and oscillation frequencies, while ignoring signal intensity and storage location. It is presented strictly as a mathematical model for foundational mechanics rather than a proven biological or physical reality.",
+    "tag": "quantum theory",
+    "link": "https://doi.org/10.5281/zenodo.25426440",
+    "date": "2026-12-20T08:28:26.567Z"
+  },
+  {
     "id": "e1797667927201",
     "title": "Quantum computing for transport research: an introduction, systematic review, and perspective",
     "summary": "{\"summary\": \"As modern transportation systems generate massive amounts of data, researchers are exploring quantum computers to solve complex routing and traffic optimization challenges. This paper reviews current studies in the field and outlines a practical roadmap to help scientists build quantum",
