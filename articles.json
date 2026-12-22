@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1797930925995",
+    "title": "Noise-resilient quantum metrology with quantum computing",
+    "summary": "Researchers combined quantum sensors with quantum computers to process raw quantum data directly, bypassing the usual bottleneck of converting information into classical data. This new method successfully improves measurement accuracy and overcomes hardware noise in practical testing.",
+    "tag": "quantum sensing",
+    "link": "https://doi.org/10.1038/s41534-026-01440-7",
+    "date": "2026-12-22T09:15:25.995Z"
+  },
+  {
     "id": "e1797844554437",
     "title": "Seq 613_ Inertial Perturbation, Relativistic Timing Drift, and Quantum Decoherence in Off-World Compute Concepts: From the Flat-Dish Fluid Model to Vibration Isolation, Gravity-Gradient Noise, and Contained Terrestrial Resilience",
     "summary": "Proposed lunar data centers and quantum computers face massive physical hurdles from vibrations, gravity shifts, and timing drift that easily disrupt delicate quantum states. Instead of chasing fragile off-world facilities, engineers should focus on building vibration-resistant, highly secure computing systems right here on Earth.",
