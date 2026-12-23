@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798016123139",
+    "title": "Google’s antitrust remedies: potential impact on US global competitiveness in AI and quantum computing",
+    "summary": "This paper examines how ongoing antitrust lawsuits against Google could change company practices and potentially affect America's global leadership in artificial intelligence and quantum computing. It suggests that courts use independent monitors for up to five years to ensure compliance and protect national competitiveness in these advanced technology sectors.",
+    "tag": "antitrust policy",
+    "link": "https://doi.org/10.1108/ijlma-07-2025-0280",
+    "date": "2026-12-23T08:55:23.139Z"
+  },
+  {
     "id": "e1797930925995",
     "title": "Noise-resilient quantum metrology with quantum computing",
     "summary": "Researchers combined quantum sensors with quantum computers to process raw quantum data directly, bypassing the usual bottleneck of converting information into classical data. This new method successfully improves measurement accuracy and overcomes hardware noise in practical testing.",
