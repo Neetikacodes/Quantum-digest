@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798102900133",
+    "title": "Noise limits on fault-tolerant fermionic quantum computing",
+    "summary": "Researchers calculated a new, higher limit for how much interference or noise a specific type of quantum computer can handle while still functioning correctly. This discovery helps set a new benchmark for the reliability and error-tolerance of future quantum systems.",
+    "tag": "error correction",
+    "link": "https://doi.org/10.1103/fnm7-c2b1",
+    "date": "2026-12-24T09:01:40.133Z"
+  },
+  {
     "id": "e1798016123139",
     "title": "Google’s antitrust remedies: potential impact on US global competitiveness in AI and quantum computing",
     "summary": "This paper examines how ongoing antitrust lawsuits against Google could change company practices and potentially affect America's global leadership in artificial intelligence and quantum computing. It suggests that courts use independent monitors for up to five years to ensure compliance and protect national competitiveness in these advanced technology sectors.",
