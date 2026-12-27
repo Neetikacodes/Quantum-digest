@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798362185088",
+    "title": "Data of \"Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations\"",
+    "summary": "Researchers combined artificial intelligence with quantum computing principles to better predict complex, chaotic physical systems over time. This dataset release provides all the code and results necessary to reproduce their method for forecasting turbulent wave patterns.",
+    "tag": "time series forecasting",
+    "link": "https://doi.org/10.5281/zenodo.25668190",
+    "date": "2026-12-27T09:03:05.088Z"
+  },
+  {
     "id": "e1798102900133",
     "title": "Noise limits on fault-tolerant fermionic quantum computing",
     "summary": "Researchers calculated a new, higher limit for how much interference or noise a specific type of quantum computer can handle while still functioning correctly. This discovery helps set a new benchmark for the reliability and error-tolerance of future quantum systems.",
