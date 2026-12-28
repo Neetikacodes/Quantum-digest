@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798451963151",
+    "title": "Computing Quantum Number in Quantum Computer — Lecture Notes",
+    "summary": "These lecture notes provide a step-by-step guide for translating everyday numbers into quantum formats and manipulating qubit states. They also demonstrate how to perform basic math operations like addition and division using quantum programming tools.",
+    "tag": "quantum arithmetic",
+    "link": "https://doi.org/10.5281/zenodo.25680244",
+    "date": "2026-12-28T09:59:23.151Z"
+  },
+  {
     "id": "e1798362185088",
     "title": "Data of \"Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations\"",
     "summary": "Researchers combined artificial intelligence with quantum computing principles to better predict complex, chaotic physical systems over time. This dataset release provides all the code and results necessary to reproduce their method for forecasting turbulent wave patterns.",
