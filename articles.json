@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798537572447",
+    "title": "Quantum computing approach to track reconstruction in strip-type particle detectors",
+    "summary": "Researchers successfully used quantum hardware to map the complex paths of subatomic particles by redesigning how detector data is fed into the processor. The new methods drastically reduced the computer resources needed while finding accurate particle paths much more reliably than older quantum approaches.",
+    "tag": "algorithms",
+    "link": "https://doi.org/10.1103/r8h6-1kxp",
+    "date": "2026-12-29T09:46:12.447Z"
+  },
+  {
     "id": "e1798451963151",
     "title": "Computing Quantum Number in Quantum Computer — Lecture Notes",
     "summary": "These lecture notes provide a step-by-step guide for translating everyday numbers into quantum formats and manipulating qubit states. They also demonstrate how to perform basic math operations like addition and division using quantum programming tools.",
