@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798623466883",
+    "title": "Quantum Reservoir Computing for Credit Card Default Prediction on a Neutral Atom Platform",
+    "summary": "{\"",
+    "tag": "quantum",
+    "link": "https://doi.org/10.1002/qute.70612",
+    "date": "2026-12-30T09:37:46.883Z"
+  },
+  {
     "id": "e1798537572447",
     "title": "Quantum computing approach to track reconstruction in strip-type particle detectors",
     "summary": "Researchers successfully used quantum hardware to map the complex paths of subatomic particles by redesigning how detector data is fed into the processor. The new methods drastically reduced the computer resources needed while finding accurate particle paths much more reliably than older quantum approaches.",
