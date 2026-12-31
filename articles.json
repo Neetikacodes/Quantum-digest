@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798709894086",
+    "title": "Emerging Distributed Computing Frameworks and Quantum-Enabled Technologies for Scalable Information Processing and Digital Innovation",
+    "summary": "This paper explores how combining everyday cloud and edge computing networks with emerging quantum technologies can create much faster and more scalable digital systems. While this hybrid approach holds great promise for handling massive amounts of data, practical hurdles like hardware limits and high error rates mean quantum systems will likely complement traditional computers rather than replace them anytime soon.",
+    "tag": "quantum integration",
+    "link": "https://doi.org/10.64917/ejecqc/volume03issue12-03",
+    "date": "2026-12-31T09:38:14.086Z"
+  },
+  {
     "id": "e1798623466883",
     "title": "Quantum Reservoir Computing for Credit Card Default Prediction on a Neutral Atom Platform",
     "summary": "{\"",
