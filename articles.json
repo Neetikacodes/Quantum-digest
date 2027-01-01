@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798797419355",
+    "title": "The Collector: Quantum Computing",
+    "summary": "Massive investments are currently being poured into the development of quantum computing. This paper explores the growing momentum and financial backing behind this next-generation technology.",
+    "tag": "industry trends",
+    "link": "https://doi.org/10.54946/wilm.12287",
+    "date": "2027-01-01T09:56:59.355Z"
+  },
+  {
     "id": "e1798709894086",
     "title": "Emerging Distributed Computing Frameworks and Quantum-Enabled Technologies for Scalable Information Processing and Digital Innovation",
     "summary": "This paper explores how combining everyday cloud and edge computing networks with emerging quantum technologies can create much faster and more scalable digital systems. While this hybrid approach holds great promise for handling massive amounts of data, practical hurdles like hardware limits and high error rates mean quantum systems will likely complement traditional computers rather than replace them anytime soon.",
