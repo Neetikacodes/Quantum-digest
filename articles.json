@@ -1,5 +1,13 @@
 [
   {
+    "id": "e1798881814054",
+    "title": "Kynéo TORUS-THORIUM CHRONO Photonic–Nuclear Metrology Protocol Building on Thorium-229 Nuclear Spectroscopy, Zero-Erasure Quantum Thermodynamics, and Ballistic Phonon Transport Object: Two-Stage Zero-Jitter Photonic–Nuclear Chronometry (17.7 fs SOI Smart Cut™ Toroidal Cavity to 0.5 fs 229Th:CaF2 Mössbauer Nuclear Clock) with Adiabatic Unitary Phase Evolution (ΔSerasure = 0) and Topological SSH Bandgap Protection (340 GHz) Quantum Metrology & Optical/Nuclear Clocks (229Th:CaF2 / SOI Photonics) · Zero-Erasure Quantum Thermodynamics & Reversible Computing · Topological Phononics & Ballistic Thermal Transport (6H-SiC)",
+    "summary": "This paper proposes a two-stage timing system that links silicon-based micro-resonators with a thorium-229 nuclear clock to achieve extreme precision. By using topological protection and reversible thermodynamic processes, the design eliminates heat generation and timing drift without requiring active cooling.",
+    "tag": "quantum metrology",
+    "link": "https://doi.org/10.5281/zenodo.25834749",
+    "date": "2027-01-02T09:23:34.054Z"
+  },
+  {
     "id": "e1798797419355",
     "title": "The Collector: Quantum Computing",
     "summary": "Massive investments are currently being poured into the development of quantum computing. This paper explores the growing momentum and financial backing behind this next-generation technology.",
